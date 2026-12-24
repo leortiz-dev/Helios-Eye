@@ -52,5 +52,7 @@ class PatchMemoryBank:
         out = torch.empty(q.shape[0], device=self.device)
         for start in range(0, q.shape[0], self.chunk_size):
             block = q[start : start + self.chunk_size]
-            out[start : start + block.shape[0]] = torch.cdist(block, self._memory).min(dim=1).values
-        return out
+            out[start : start + block.shape[0]] = torch.cdist(
+                block, self._memory, compute_mode="donot_use_mm_for_euclid_dist"
+            ).min(dim=1).values
+            return out
