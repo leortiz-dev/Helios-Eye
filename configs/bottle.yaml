@@ -1,0 +1,16 @@
+category: bottle
+data_root: D:/datasets/mvtec_ad
+seed: 0
+
+model:
+  backbone: wide_resnet50_2
+  layers: [layer2, layer3]
+  image_size: 256
+  neighborhood: 3
+
+coreset:
+  ratio: 0.1
+  projection_dim: 128
+
+scoring:
+  smoothing_sigma: 4.0
