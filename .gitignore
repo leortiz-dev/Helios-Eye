@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Datos y resultados pesados (no van al repositorio)
+data/
+datasets/
+outputs/
+runs/
+*.pth
+*.pt
+*.ckpt
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
